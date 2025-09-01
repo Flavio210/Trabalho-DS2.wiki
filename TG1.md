@@ -61,22 +61,6 @@ Atualizar conteúdos didáticos (Tutor/Curador): Insere novos materiais, fontes 
 Validar recomendações de estudo (Tutor/Curador): Confirma se as sugestões de estudo são apropriadas para o progresso e o perfil do estudante.
 Monitorar eficácia do aprendizado (Tutor/Curador): Acompanha as métricas de desempenho e indica melhorias nos conteúdos e na IA.
 
-Caso de Uso Crítico / Mais Importante:
-Pesquisar um tema de estudo (Aluno)
-* Ator Primário: Aluno
-* Objetivo: Receber conteúdos relevantes e explicações detalhadas sobre um tema.
-* Pré-condição: Aluno autenticado no sistema.
-Fluxo Principal:
-1. Estudante coloca o tópico ou palavra-chave.
-2. Sistema faz uma solicitação à IA para tratar o tópico.
-3. IA cria um resumo, recomenda materiais extras e mostra exemplos.
-4. Sistema apresenta os resultados ao estudante.
-5. Estudante é capaz de interagir com a IA, fazendo perguntas adicionais.
-
-Pós-condição: O estudante recebe informações pertinentes, e o registro é renovado.
-
-Exceções: Se não houver conteúdo disponível, a IA sugere tópicos correlatos ou aponta fontes externas confiáveis.
-
 
 <img width="660" height="611" alt="image" src="https://github.com/user-attachments/assets/db7995aa-95d9-4f23-8dfc-3cbeb7ed1476" />
 
