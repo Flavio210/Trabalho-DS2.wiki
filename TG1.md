@@ -61,6 +61,7 @@ Atualizar conteúdos didáticos (Tutor/Curador): Insere novos materiais, fontes 
 Validar recomendações de estudo (Tutor/Curador): Confirma se as sugestões de estudo são apropriadas para o progresso e o perfil do estudante.
 Monitorar eficácia do aprendizado (Tutor/Curador): Acompanha as métricas de desempenho e indica melhorias nos conteúdos e na IA.
 
+[Caso.de.Uso.Critico.Tg1.xlsx](https://github.com/user-attachments/files/22070421/Caso.de.Uso.Critico.Tg1.xlsx)
 
 <img width="660" height="611" alt="image" src="https://github.com/user-attachments/assets/db7995aa-95d9-4f23-8dfc-3cbeb7ed1476" />
 
