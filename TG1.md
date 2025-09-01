@@ -1,6 +1,6 @@
-## TG1 – Cenário de Negócio, Concepção do Sistema e Modelo de Caso de Uso.
+# TG1 – Cenário de Negócio, Concepção do Sistema e Modelo de Caso de Uso.
 
-# Cenário de Negócio / Concepção – Sistema de Apoio a Estudos com IA.
+##  Cenário de Negócio / Concepção – Sistema de Apoio a Estudos com IA.
 
 Problema ou Oportunidade Percebida:
 A educação convencional frequentemente falha em acomodar as particularidades de cada estudante. Alunos enfrentam desafios para estruturar seus estudos, entender assuntos difíceis e encontrar bons recursos educacionais. Existe uma demanda por uma plataforma digital que proporcione ensino adaptado e assistência constante.
@@ -28,8 +28,8 @@ Critérios de Qualidade para o Produto:
 * Escalabilidade: Suporte a múltiplos usuários simultâneos, com capacidade de expansão.
 * Eficiência: Respostas rápidas e relevantes da IA, otimizando o tempo de estudo.
 
-# Modelo de Caso de Uso
-Atores e Casos de Uso:
+##  Modelo de Caso de Uso
+### Atores e Casos de Uso:
 
 **Aluno**
 * Realizar login e logout
@@ -76,6 +76,10 @@ Fluxo Principal:
 Pós-condição: O estudante recebe informações pertinentes, e o registro é renovado.
 
 Exceções: Se não houver conteúdo disponível, a IA sugere tópicos correlatos ou aponta fontes externas confiáveis.
+
+
+<img width="660" height="611" alt="image" src="https://github.com/user-attachments/assets/db7995aa-95d9-4f23-8dfc-3cbeb7ed1476" />
+
 
 
 
