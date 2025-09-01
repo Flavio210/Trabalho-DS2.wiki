@@ -50,15 +50,25 @@ O Tutor/Curador revisa e aperfeiçoa materiais educacionais, enquanto o Administ
 
 ### Descrição Resumida de Casos de Uso:
 Fazer login e logout (Aluno): O estudante insere suas informações de acesso; o sistema verifica e concede entrada. O logout finaliza a sessão com segurança.
+
 Buscar tema de estudo (Aluno): O estudante informa um tópico; a inteligência artificial apresenta conteúdos e materiais recomendados.
+
 Receber resumos e materiais (Aluno): O sistema elabora resumos do tópico buscado e sugere materiais adicionais.
+
 Realizar perguntas rápidas (Aluno): O estudante levanta dúvidas; a inteligência artificial responde de acordo com o nível do aluno.
+
 Ver histórico de pesquisas (Aluno): O estudante consulta o histórico de interações, podendo rever os conteúdos aprendidos.
+
 Gerenciar usuários e permissões (Administrador): Adiciona, modifica ou exclui usuários e define níveis de acesso.
+
 Monitorar registros e desempenho da IA (Administrador): Analisa métricas de uso e performance, assegurando a qualidade do sistema.
+
 Revisar conteúdos gerados pela IA (Tutor/Curador): Valida ou ajusta os materiais para assegurar a qualidade educacional.
+
 Atualizar conteúdos didáticos (Tutor/Curador): Insere novos materiais, fontes e referências confiáveis no sistema.
+
 Validar recomendações de estudo (Tutor/Curador): Confirma se as sugestões de estudo são apropriadas para o progresso e o perfil do estudante.
+
 Monitorar eficácia do aprendizado (Tutor/Curador): Acompanha as métricas de desempenho e indica melhorias nos conteúdos e na IA.
 
 [Caso.de.Uso.Critico.Tg1.xlsx](https://github.com/user-attachments/files/22070421/Caso.de.Uso.Critico.Tg1.xlsx)
