@@ -2,13 +2,13 @@
 
 ##  Cenário de Negócio / Concepção – Sistema de Apoio a Estudos com IA.
 
-Problema ou Oportunidade Percebida:
+**Problema ou Oportunidade Percebida:**
 A educação convencional frequentemente falha em acomodar as particularidades de cada estudante. Alunos enfrentam desafios para estruturar seus estudos, entender assuntos difíceis e encontrar bons recursos educacionais. Existe uma demanda por uma plataforma digital que proporcione ensino adaptado e assistência constante.
 
-Razão ou Justificativa:
+**Razão ou Justificativa:**
 O Sistema de Apoio a Estudos com IA permitirá que alunos tenham acesso a um tutor virtual 24/7, capaz de gerar conteúdos personalizados, esclarecer dúvidas e organizar histórico de estudo. A presença do Tutor/Curador garante que os conteúdos produzidos pela IA sejam pedagógica e didaticamente confiáveis.
 
-Descrição Sucinta do Produto de Software:
+**Descrição Sucinta do Produto de Software:**
 * Faça login e acesse seu perfil;
 * Pesquise temas de estudo e receba materiais sugeridos pela IA;
 * Faça perguntas e obtenha respostas explicativas;
@@ -16,12 +16,12 @@ Descrição Sucinta do Produto de Software:
 * Receba recomendações personalizadas com base em seu progresso.
 O Tutor/Curador revisa e aperfeiçoa materiais educacionais, enquanto o Administrador supervisiona os usuários e avalia a eficácia do sistema.
 
-Clientes, Usuários e Envolvidos/Impactados:
+**Clientes, Usuários e Envolvidos/Impactados:**
 * Clientes: Alunos do ensino médio, universitário ou cursos técnicos que buscam otimizar seu aprendizado.
 * Usuários: Alunos cadastrados, tutores/curadores de conteúdo, professores que eventualmente acessam relatórios.
 * Envolvidos/Impactados: Instituições de ensino, pais/responsáveis, desenvolvedores da plataforma.
 
-Critérios de Qualidade para o Produto:
+**Critérios de Qualidade para o Produto:**
 * Usabilidade: Interface intuitiva e responsiva, fácil para todos os usuários.
 * Segurança: Proteção de dados pessoais e histórico de estudos.
 * Confiabilidade: Alta disponibilidade do sistema e respostas consistentes da IA.
@@ -48,7 +48,7 @@ Critérios de Qualidade para o Produto:
 * Validar recomendações personalizadas de estudo.
 * Monitorar eficácia do aprendizado.
 
-Descrição Resumida de Casos de Uso:
+### Descrição Resumida de Casos de Uso:
 Fazer login e logout (Aluno): O estudante insere suas informações de acesso; o sistema verifica e concede entrada. O logout finaliza a sessão com segurança.
 Buscar tema de estudo (Aluno): O estudante informa um tópico; a inteligência artificial apresenta conteúdos e materiais recomendados.
 Receber resumos e materiais (Aluno): O sistema elabora resumos do tópico buscado e sugere materiais adicionais.
