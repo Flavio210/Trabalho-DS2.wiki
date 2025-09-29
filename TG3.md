@@ -43,13 +43,13 @@ O sistema deve permitir que os usuários façam login e logout, assegurando um a
 **RF02 – Pesquisa de Tema de Estudo**  
 O estudante deve ser capaz de buscar um tema e receber resumos e materiais organizados por meio da inteligência artificial.
 
-**RF03 – Realizar Pergunta ao Tutor Virtual (UC01)**  
+**RF03 – Realizar Pergunta ao Tutor Virtual**  
 O aluno deve ter a possibilidade de fazer perguntas abertas, recebendo respostas detalhadas que se adequem ao seu nível de conhecimento.
 
 **RF04 – Histórico de Estudos**  
 O sistema deve conservar um registro de pesquisas, perguntas e recomendações, permitindo que o aluno revise conteúdos previamente explorados.
 
-**RF05 – Atualização de Conteúdo Didático (UC02)**  
+**RF05 – Atualização de Conteúdo Didático**  
 O tutor ou curador deve ter a função de revisar, adicionar e atualizar os materiais disponíveis no sistema, garantindo a confiabilidade pedagógica.
 
 **RF06 – Administração de Usuários**  
