@@ -37,25 +37,25 @@ O sistema deve promover o aprendizado dos alunos ao oferecer os seguintes recurs
 
 Os requisitos funcionais detalham as ações que o sistema deve realizar, sendo estritamente relacionados aos casos de uso planejados.
 
-RF01 – Autenticação de Usuário  
+**RF01 – Autenticação de Usuário**
 O sistema deve permitir que os usuários façam login e logout, assegurando um acesso seguro aos perfis de aprendizado dos alunos.
 
-RF02 – Pesquisa de Tema de Estudo  
+**RF02 – Pesquisa de Tema de Estudo**  
 O estudante deve ser capaz de buscar um tema e receber resumos e materiais organizados por meio da inteligência artificial.
 
-RF03 – Realizar Pergunta ao Tutor Virtual (UC01)  
+**RF03 – Realizar Pergunta ao Tutor Virtual (UC01)**  
 O aluno deve ter a possibilidade de fazer perguntas abertas, recebendo respostas detalhadas que se adequem ao seu nível de conhecimento.
 
-RF04 – Histórico de Estudos  
+**RF04 – Histórico de Estudos**  
 O sistema deve conservar um registro de pesquisas, perguntas e recomendações, permitindo que o aluno revise conteúdos previamente explorados.
 
-RF05 – Atualização de Conteúdo Didático (UC02)  
+**RF05 – Atualização de Conteúdo Didático (UC02)**  
 O tutor ou curador deve ter a função de revisar, adicionar e atualizar os materiais disponíveis no sistema, garantindo a confiabilidade pedagógica.
 
-RF06 – Administração de Usuários  
+**RF06 – Administração de Usuários**  
 O administrador deve gerir as contas de alunos e tutores, bem como configurar as permissões de acesso.
 
-RF07 – Monitoramento do Desempenho da IA  
+**RF07 – Monitoramento do Desempenho da IA**  
 O administrador deve acompanhar métricas de desempenho, como a disponibilidade e a qualidade das respostas geradas.
 
 ## Regras de Negócio
