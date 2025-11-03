@@ -1,39 +1,50 @@
-Aplicação dos Padrões GRASP
+## 1. Padrão Creator (Criador)## 
 
-A modelagem do caso de uso “Solicitar Auxílio ao Tutor Virtual (IA)” utilizou quatro princípios fundamentais do conjunto de padrões GRASP — Criador, Controlador, Alta Coesão e Baixo Acoplamento — para definir adequadamente a distribuição de responsabilidades entre os objetos do sistema.
+### Aplicação:### 
+O padrão Creator foi implementado na classe TutorAI, que tem a função de gerar o objeto Interacao.
 
- 1. Criador (Creator)
+### Justificativa:### 
+O TutorAI possui todas as informações essenciais, como o prompt fornecido pelo usuário, o contexto da dúvida e a referência ao estudante, sendo assim o componente ideal para criar novas interações. Isso preserva o encapsulamento e a coesão, pois a instância do objeto “Interacao” se realiza no ambiente que realmente utiliza suas informações, evitando que outras classes precisem acessar os detalhes internos da estrutura da interação.
 
-O padrão Criador foi aplicado à classe TutorVirtual, que é responsável pela criação de objetos da classe Interacao. Essa escolha se baseia no fato de que o Tutor Virtual possui as informações e o contexto necessários para gerar novas interações, como o aluno solicitante e o conteúdo da dúvida.
-Motivo da utilização: essa abordagem mantém o encapsulamento dos dados e evita dependências externas desnecessárias, assegurando coesão entre as responsabilidades do TutorVirtual e o ciclo de vida da Interacao.
+## 2. Padrão Controller (Controlador)## 
 
- 2. Controlador (Controller)
+### Aplicação:### 
+O CtlTutor funciona como Controlador, recebendo as requisições provenientes da interface (InterfaceTutor) e gerenciando o fluxo de mensagens entre a interface, o TutorAI, o MotorIA e o Histórico.
 
-A classe ControladorPergunta foi introduzida para atuar como intermediária entre a interface do usuário e as classes de negócio. Ela coordena o fluxo de execução do caso de uso, recebendo a dúvida do aluno, encaminhando-a ao Tutor Virtual, e posteriormente registrando o resultado no histórico.
-Motivo da utilização: o uso do padrão Controlador evita que a interface do usuário (InterfaceAluno) fique sobrecarregada com regras de negócio, promovendo baixo acoplamento entre a camada de apresentação e a lógica do sistema, além de centralizar o controle do processo de interação.
+### Justificativa:### 
+O CtlTutor centraliza a lógica de controle para a funcionalidade “Solicitar Auxílio ao Tutor Virtual”, aplicando o princípio GRASP de baixo acoplamento entre a interface e a lógica de negócio. Com isso, a InterfaceTutor se limita a enviar comandos e exibir respostas, sem que precise lidar com regras de processamento ou gerenciamento de dados, promovendo uma boa organização e separação de responsabilidades.
 
- 3. Alta Coesão (High Cohesion)
+## 3. Alta Coesão (High Cohesion)## 
 
-O sistema foi projetado com classes que possuem responsabilidades únicas e bem definidas.
+### Aplicação:### 
+Cada classe no diagrama possui uma responsabilidade clara e específica:
 
-InterfaceAluno: responsável apenas pela comunicação com o usuário.
+InterfaceTutor → exibe e recolhe informações do usuário.
 
-ControladorPergunta: gerencia o fluxo de requisição e resposta.
+CtlTutor → gerencia o fluxo e atua como mediador entre as camadas.
 
-TutorVirtual / MotorIA: executam o processamento da dúvida e a geração da resposta.
+TutorAI → analisa a dúvida e cria a interação.
 
-HistoricoDeEstudos: mantém o registro das interações realizadas.
+ModelIA → realiza o processamento do prompt e produz a saída.
 
-Motivo da utilização: ao garantir que cada classe tenha uma função clara e específica, o sistema se torna mais fácil de manter e evoluir. Isso reduz o risco de sobrecarga de funções e melhora a legibilidade do código, atendendo diretamente ao princípio de alta coesão.
+Historico → guarda as respostas e interações anteriores.
 
- 4. Baixo Acoplamento (Low Coupling)
+### Justificativa:### 
+A alta coesão assegura que cada componente realize uma função específica, sem sobreposição de tarefas. Isso torna a manutenção e a evolução mais fáceis, já que alterações em uma funcionalidade impactam apenas uma classe.
 
-O projeto também adotou o princípio de baixo acoplamento, assegurando que os componentes do sistema interajam apenas por meio de interfaces bem definidas e sem dependências diretas entre si.
+## 4. Baixo Acoplamento (Low Coupling)## 
 
-A InterfaceAluno comunica-se apenas com o ControladorPergunta, sem conhecer a implementação da IA.
+### Aplicação:### 
+O diagrama ilustra que as classes se comunicam por meio de mensagens necessárias e claramente definidas, tais como:
 
-O MotorIA opera de forma independente, processando apenas os dados recebidos.
+A InterfaceTutor se relaciona unicamente com o CtlTutor, sem interagir diretamente com a IA.
 
-O HistoricoDeEstudos é atualizado por meio de chamadas controladas, sem dependência direta das classes de interface.
+O TutorAI se conecta com o ModelIA e o Historico, mas sem depender de sua implementação interna.
 
-Motivo da utilização: essa estrutura reduz o impacto de mudanças e facilita a substituição de componentes, como a troca do motor de IA, sem necessidade de modificar outras partes do sistema.
+O Historico apenas recebe informações para armazenar, sem ter conhecimento da lógica envolvida na geração da resposta.
+
+### Justificativa:### 
+Esse afastamento reduz as dependências diretas entre as classes, permitindo que partes do sistema, como o MotorIA, sejam substituídas ou atualizadas sem impactar os demais componentes. Isso assegura flexibilidade, facilidade de manutenção e um baixo impacto com futuras mudanças.
+
+![Diagrama-de-Sequencia](https://github.com/user-attachments/assets/bc983678-3d3c-4c57-914e-05826fe1fcb7)
+
