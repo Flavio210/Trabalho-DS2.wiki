@@ -1,136 +1,35 @@
-✅ Diagrama de Componentes – Visão de Alto Nível do Sistema (Tutor Virtual IA)
+# Visão de alto nível do sistema do projeto
+O diagrama de componentes representa a estrutura modular do sistema Tutor Virtual, demonstrando como cada módulo se relaciona funcionalmente para atender às operações principais do sistema. A seguir, são apresentados os motivos que justificam cada conexão existente entre os componentes do projeto.|
 
-A arquitetura em componentes do sistema Tutor Virtual foi organizada considerando os principais módulos funcionais e suas responsabilidades. Abaixo está a descrição textual do diagrama de componentes, seguida da explicação de por que cada componente se conecta aos outros.
+Descrição das Conexões entre os Componentes
+1. InterfaceAluno → GerenciadorPerguntas
 
-🔷 Componentes do Sistema
-1. InterfaceAluno (Front-end Web ou App)
+A InterfaceAluno está conectada ao GerenciadorPerguntas porque todas as requisições realizadas pelo aluno — como enviar perguntas, consultar respostas ou solicitar interações — são encaminhadas a esse componente, que centraliza o fluxo de processamento.
+Dessa forma, a interface permanece responsável apenas pela interação visual, enquanto a lógica de processamento é conduzida pelo gerenciador.
 
-Responsável por:
+2. GerenciadorPerguntas → TutorVirtual
 
-Capturar perguntas do aluno
+O GerenciadorPerguntas se conecta ao TutorVirtual para encaminhar as solicitações de auxílio feitas pelo aluno.
+O TutorVirtual é o módulo responsável por analisar a solicitação, gerar uma resposta e iniciar um novo registro de interação quando necessário.
+Essa conexão existe porque o GerenciadorPerguntas atua como intermediário entre a interface e o módulo de inteligência, repassando ao TutorVirtual apenas as requisições validadas e necessárias.
 
-Exibir as respostas geradas pela IA
+3. TutorVirtual → SGBD
 
-Listar histórico de interações
+O TutorVirtual acessa o SGBD para consultar informações relevantes que possam melhorar a resposta criada, além de registrar dados estruturados durante o processamento.
+Essa conexão existe porque o TutorVirtual necessita consultar e armazenar informações persistentes, e o SGBD é o provedor dessas operações de persistência.
 
-2. ControladorPergunta
+5. HistóricoEstudos → SGBD
 
-Responsável por coordenar:
+O componente HistóricoEstudos acessa o SGBD para salvar e recuperar registros das interações realizadas anteriormente.
+Essa ligação existe porque o armazenamento real dos dados não é feito no módulo de histórico, mas sim no SGBD.
+O HistóricoEstudos funciona como um componente de domínio que organiza e interpreta dados, enquanto o SGBD é responsável pela persistência.
 
-Recebimento das perguntas
+6. GerenciadorContas → SGBD
 
-Encaminhamento ao TutorVirtual
+O GerenciadorContas está conectado ao SGBD porque deve consultar e armazenar dados relacionados aos perfis dos alunos, incluindo informações de cadastro, preferências e configurações da conta.
+Essa ligação garante que o GerenciadorContas manipule informações atualizadas e persistentes.
 
-Recebimento da resposta
+7. Autenticador → SGBD
 
-Registro no histórico
-
-3. TutorVirtual (IA Orquestrador)
-
-Módulo central responsável por:
-
-Criar e gerenciar Interações
-
-Enviar dados ao MotorIA
-
-Integrar resposta e contexto
-
-4. MotorIA (Mecanismo de IA)
-
-Sistema responsável por:
-
-Processar a pergunta
-
-Consultar modelos de linguagem
-
-Acessar dados externos de aprendizado
-
-5. BaseDeConhecimento
-
-Repositório com:
-
-Materiais acadêmicos
-
-Textos
-
-Exemplos de código
-
-Conteúdo pedagógico
-
-6. HistoricoDeEstudos
-
-Armazena:
-
-Todas as interações feitas pelo aluno
-
-Timestamp, pergunta, resposta
-
-Dados para relatórios de progresso
-
-🚀 Diagrama de Componentes (Descrição Textual)
-
-O diagrama é composto pelos seguintes componentes e conexões:
-
-InterfaceAluno → ControladorPergunta → TutorVirtual → MotorIA → BaseDeConhecimento
-                   ↓                                      ↑
-                   └──────────── HistoricoDeEstudos ──────┘
-
-Justificativa das Conexões Entre os Componentes
-
-1. InterfaceAluno → ControladorPergunta
-
-Motivo:
-
-A interface não deve conter lógica de negócio.
-
-Toda requisição do usuário é enviada ao controlador.
-
-Esse acoplamento segue o padrão Controller.
-
-2. ControladorPergunta → TutorVirtual
-
-Motivo:
-
-O TutorVirtual é o módulo que sabe como processar uma dúvida.
-
-O Controlador apenas direciona o fluxo, sem implementar lógica interna.
-
-Promove baixo acoplamento e alta coesão.
-
-3. TutorVirtual → MotorIA
-
-Motivo:
-
-O TutorVirtual é responsável por criar Interações (padrão Creator) e solicitar processamento ao MotorIA.
-
-Ele envia apenas dados necessários: pergunta, contexto e parâmetros de IA.
-
-4. MotorIA → BaseDeConhecimento
-
-Motivo:
-
-O MotorIA pode consultar banco de materiais didáticos para gerar respostas mais contextualizadas.
-
-O TutorVirtual não precisa conhecer a estrutura interna da base.
-
-Garante encapsulamento e especialização das responsabilidades.
-
-5. TutorVirtual → HistoricoDeEstudos
-
-Motivo:
-
-Depois que a resposta é gerada, o TutorVirtual (via Controlador) registra a interação.
-
-O histórico é um módulo isolado, independente do processamento da IA.
-
-Esse isolamento melhora a manutenibilidade.
-
-6. ControladorPergunta → HistoricoDeEstudos
-
-Motivo:
-
-Centraliza o registro das interações.
-
-Garante rastreamento completo para futuras análises.
-
-<img width="1536" height="1024" alt="Diagrama-d-Componentes" src="https://github.com/user-attachments/assets/f88ac555-4d28-46e8-b792-02db06f5ebfd" />
+O Autenticador se conecta ao SGBD para verificar credenciais e recuperar informações necessárias à validação de acesso.
+O módulo precisa consultar dados persistidos para confirmar se um usuário existe e se suas informações estão corretas.
